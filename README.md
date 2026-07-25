@@ -1,23 +1,52 @@
-# co4c542748860044c52c90fa8
+<div align="center">
 
-Warning: Vite enforces using jsx syntax inside jsx/tsx files, so it will complain about that. Solution: rename `.js` files to `.jsx` :)
+# 🚐 Van Project — React Router Practice
 
-Quick start:
+A van rental browsing app built while learning **React Router DOM** — nested routes, dynamic route params, loaders, and protected/layout routes.
 
+[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)](https://reactrouter.com/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+
+</div>
+
+---
+
+## 📖 About
+
+This project was built as a hands-on exercise while learning React Router DOM — specifically nested routing, dynamic segments (e.g. `/vans/:id`), route loaders, and layout routes with `<Outlet />`. It's based on Scrimba's "Vanlife" project structure, used here as a practical way to internalize routing patterns before applying them in production apps.
+
+---
+
+## ✨ What This Covers
+
+- **Nested & Layout Routes** — Shared layouts with `<Outlet />` for host dashboard sections
+- **Dynamic Route Params** — Van detail pages via `/vans/:id`
+- **Route Loaders** — Data fetching tied directly to route definitions
+- **Client-Side Filtering** — Filtering van listings by type via URL search params
+- **Custom Express Server** — A small local API (`server.js`) serving van data for the app to consume
+
+---
+
+## 🛠️ Tech Stack
+
+React · React Router DOM · Vite · Express (local mock API)
+
+---
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/mohamed-ayad40/van-project.git
+cd van-project
+npm install
+npm start
 ```
-$ npm install
-$ npm start
-````
 
-Head over to https://vitejs.dev/ to learn more about using vite
-## About Scrimba
+> Note: Vite requires `.jsx` extensions for files containing JSX syntax.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Frontend Developer Career Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+---
 
-- [Our courses](https://scrimba.com/allcourses)
-- [The Frontend Career Path](https://scrimba.com/learn/frontend)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+## 📄 License
 
-Happy Coding!
+MIT © [Mohamed Ayad](https://github.com/mohamed-ayad40)
